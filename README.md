@@ -1,0 +1,1 @@
+ Open the file in Chrome or Safari, enter your name/initials as your ID, and rate each item using the buttons provided. When finished, click Download .json on the final screen and reply to this email with the attached file.
